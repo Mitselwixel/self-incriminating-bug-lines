@@ -1,9 +1,12 @@
 import os
 
-LINE = (
-    "Email app lost my message after I archived it, deleted the archive, "
-    "then emptied the trash to be thorough"
+# The joke escalates in three self-inflicted steps; the last one is the turn.
+STEPS = (
+    "Email app lost my message after I archived it",
+    "deleted the archive",
+    "then emptied the trash to be thorough",
 )
+LINE = ", ".join(STEPS)
 
 
 def main() -> None:
